@@ -4,3 +4,5 @@ xarray
 numpy
 netCDF4
 requests
+streamlit
+requests
